@@ -1,0 +1,6 @@
+{
+  "name": "ADVANCED MATHEMATICS — FINAL SEMESTER SUMMATIVE PRACTICE | GRADE 9 PRO",
+  "description": "Interactive Grade 9 advanced mathematics summative assessment platform with 40 rigorous problems, geometrically accurate visual stimuli, automated scoring, detailed step-by-step discussions, and English voice narration by Mr Jo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
